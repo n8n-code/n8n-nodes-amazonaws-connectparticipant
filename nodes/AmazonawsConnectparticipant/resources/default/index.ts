@@ -493,7 +493,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Attachment Id",
+			"displayName": "Attachment ID",
 			"name": "AttachmentId",
 			"type": "string",
 			"default": "",
@@ -637,7 +637,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Contact Id",
+			"displayName": "Contact ID",
 			"name": "ContactId",
 			"type": "string",
 			"default": "",

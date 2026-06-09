@@ -8,7 +8,7 @@ import type {
 export class AmazonawsConnectparticipantApi implements ICredentialType {
 	name = 'N8nDevAmazonawsConnectparticipantApi';
 
-	displayName = 'amazonaws-connectparticipant API';
+	displayName = 'Amazonaws Connectparticipant API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsConnectparticipant/amazonaws-connectparticipant.png', dark: 'file:../nodes/AmazonawsConnectparticipant/amazonaws-connectparticipant.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsConnectparticipantApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://participant.connect.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-connectparticipant API server',
+			description: 'The base URL of your Amazonaws Connectparticipant API server',
 		},
 		{
 			displayName: 'API Key',

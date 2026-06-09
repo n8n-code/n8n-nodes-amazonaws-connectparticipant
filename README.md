@@ -53,9 +53,19 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post complete attachment upload, Post create participant connection, Post disconnect participant, Post get attachment, Post get transcript, Post send event, Post send message, Post start attachment upload |
+<details>
+<summary><b>Default</b> (8 operations)</summary>
+
+- Post Complete Attachment Upload
+- Post Create Participant Connection
+- Post Disconnect Participant
+- Post Get Attachment
+- Post Get Transcript
+- Post Send Event
+- Post Send Message
+- Post Start Attachment Upload
+
+</details>
 
 ---
 
